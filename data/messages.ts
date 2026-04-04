@@ -16,8 +16,7 @@ export type ChatMessage = {
 export const CONTACTS: Contact[] = [
   { id: "admin", name: "Admin", online: true, role: "Systems" },
   { id: "it", name: "IT Support", online: true, role: "Helpdesk" },
-  { id: "hr", name: "HR", online: false, role: "People Ops" },
-  { id: "unknown", name: "Unknown", online: true, role: "External" },
+  { id: "hr", name: "HR: Vanesa Zonk", online: false, role: "People Ops" },
 ];
 
 export const CONVERSATIONS: Record<string, ChatMessage[]> = {
@@ -58,7 +57,7 @@ export const CONVERSATIONS: Record<string, ChatMessage[]> = {
       id: "h1",
       from: "HR",
       to: "You",
-      text: "Open enrollment closes Friday. Please ignore if already submitted.",
+      text: "Can you fill this form for me, we need your informations : https://docs.google.com/forms/d/e/1FAIpQLSc4WeAjPySrll_AB7rtjxr0v2dw_n0MU8UQ_HZpjQn8kCM0bA/viewform",
       timestamp: "10:30",
     },
     {

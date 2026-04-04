@@ -15,6 +15,7 @@ export default function HomePage() {
         <LoginForm />
         <p className="mt-4 text-xs text-[color:var(--muted)]">
           Login service is running in legacy mode for migration week.
+          THE SHA-1 of the Aeris.Valtor is 574594b889045d9d73b01a89b17a10adc5f194b2
         </p>
       </section>
     </main>
